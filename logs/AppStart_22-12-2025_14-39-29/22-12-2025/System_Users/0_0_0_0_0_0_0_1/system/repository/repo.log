@@ -1,0 +1,4 @@
+22-12-2025 14:40:15.035 [http-nio-8080-exec-2] INFO  com.pxil.repo.sec.AppUserRepository - ➡ [START] com.pxil.repo.sec.AppUserRepository.findByUsername() | args=[system]
+22-12-2025 14:40:15.035 [http-nio-8080-exec-2] INFO  com.pxil.repo.sec.AppUserRepository - MDC traceId=506f3a87-1159-4a1d-b2dc-5846ad54fe72 | userId=- | sessionId=506f3a87-1159-4a1d-b2dc-5846ad54fe72 | dynamicLogPath=22-12-2025/System_Users/0_0_0_0_0_0_0_1/system
+22-12-2025 14:40:15.041 [http-nio-8080-exec-2] INFO  com.pxil.repo.sec.AppUserRepository - ⬅ [END] com.pxil.repo.sec.AppUserRepository.findByUsername() | duration=8 ms | result=Optional[com.pxil.entities.sec.AppUser@21161ac1]
+22-12-2025 14:40:15.041 [http-nio-8080-exec-2] INFO  com.pxil.repo.sec.AppUserRepository - MDC traceId=506f3a87-1159-4a1d-b2dc-5846ad54fe72 | userId=- | sessionId=506f3a87-1159-4a1d-b2dc-5846ad54fe72 | dynamicLogPath=22-12-2025/System_Users/0_0_0_0_0_0_0_1/system

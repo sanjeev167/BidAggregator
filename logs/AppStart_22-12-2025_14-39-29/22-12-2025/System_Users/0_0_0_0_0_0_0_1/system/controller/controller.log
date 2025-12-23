@@ -1,0 +1,4 @@
+22-12-2025 14:40:15.150 [http-nio-8080-exec-2] INFO  c.p.a.s.c.test.SystemTestController - ➡ [START] com.pxil.api.system.ctrl.test.SystemTestController.testSystemAccess() | args=[]
+22-12-2025 14:40:15.150 [http-nio-8080-exec-2] INFO  c.p.a.s.c.test.SystemTestController - MDC traceId=506f3a87-1159-4a1d-b2dc-5846ad54fe72 | userId=- | sessionId=506f3a87-1159-4a1d-b2dc-5846ad54fe72 | dynamicLogPath=22-12-2025/System_Users/0_0_0_0_0_0_0_1/system
+22-12-2025 14:40:15.150 [http-nio-8080-exec-2] INFO  c.p.a.s.c.test.SystemTestController - ⬅ [END] com.pxil.api.system.ctrl.test.SystemTestController.testSystemAccess() | duration=0 ms | result=<200 OK OK,SYSTEM access granted,[]>
+22-12-2025 14:40:15.150 [http-nio-8080-exec-2] INFO  c.p.a.s.c.test.SystemTestController - MDC traceId=506f3a87-1159-4a1d-b2dc-5846ad54fe72 | userId=- | sessionId=506f3a87-1159-4a1d-b2dc-5846ad54fe72 | dynamicLogPath=22-12-2025/System_Users/0_0_0_0_0_0_0_1/system

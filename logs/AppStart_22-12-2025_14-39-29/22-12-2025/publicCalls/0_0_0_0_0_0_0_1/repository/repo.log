@@ -1,0 +1,8 @@
+22-12-2025 14:40:57.676 [http-nio-8080-exec-4] INFO  com.pxil.repo.sec.AppUserRepository - ➡ [START] com.pxil.repo.sec.AppUserRepository.findByUsername() | args=[system]
+22-12-2025 14:40:57.679 [http-nio-8080-exec-4] INFO  com.pxil.repo.sec.AppUserRepository - ⬅ [END] com.pxil.repo.sec.AppUserRepository.findByUsername() | duration=3 ms | result=Optional[com.pxil.entities.sec.AppUser@48613667]
+22-12-2025 14:40:57.803 [http-nio-8080-exec-4] INFO  com.pxil.repo.sec.AppUserRepository - ➡ [START] com.pxil.repo.sec.AppUserRepository.findByUsername() | args=[system]
+22-12-2025 14:40:57.806 [http-nio-8080-exec-4] INFO  com.pxil.repo.sec.AppUserRepository - ⬅ [END] com.pxil.repo.sec.AppUserRepository.findByUsername() | duration=3 ms | result=Optional[com.pxil.entities.sec.AppUser@55c92327]
+22-12-2025 14:41:39.744 [http-nio-8080-exec-5] INFO  com.pxil.repo.sec.AppUserRepository - ➡ [START] com.pxil.repo.sec.AppUserRepository.findByUsername() | args=[superadmin]
+22-12-2025 14:41:39.748 [http-nio-8080-exec-5] INFO  com.pxil.repo.sec.AppUserRepository - ⬅ [END] com.pxil.repo.sec.AppUserRepository.findByUsername() | duration=4 ms | result=Optional[com.pxil.entities.sec.AppUser@39181a12]
+22-12-2025 14:41:39.964 [http-nio-8080-exec-5] INFO  com.pxil.repo.sec.AppUserRepository - ➡ [START] com.pxil.repo.sec.AppUserRepository.findByUsername() | args=[superadmin]
+22-12-2025 14:41:39.973 [http-nio-8080-exec-5] INFO  com.pxil.repo.sec.AppUserRepository - ⬅ [END] com.pxil.repo.sec.AppUserRepository.findByUsername() | duration=9 ms | result=Optional[com.pxil.entities.sec.AppUser@6474c6be]

@@ -1,0 +1,2 @@
+22-12-2025 14:40:35.521 [http-nio-8080-exec-3] INFO  c.p.s.sec.impl.AppUserServiceImpl - ➡ [START] com.pxil.services.sec.impl.AppUserServiceImpl.getAllUsers() | args=[]
+22-12-2025 14:40:35.527 [http-nio-8080-exec-3] INFO  c.p.s.sec.impl.AppUserServiceImpl - ⬅ [END] com.pxil.services.sec.impl.AppUserServiceImpl.getAllUsers() | duration=6 ms | result=[com.pxil.dtos.sec.AppUserDto@5450edfb, com.pxil.dtos.sec.AppUserDto@52daba8e, com.pxil.dtos.sec.AppUserDto@1c09497e, com.pxil.dtos.sec.AppUserDto@7787f527, com.pxil.dtos.sec.AppUserDto@24ebf119]
